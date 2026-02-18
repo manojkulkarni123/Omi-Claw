@@ -4,3 +4,4 @@ requests
 telethon
 langchain-groq
 python-dotenv
+pydantic
