@@ -256,15 +256,13 @@ async def demo_transcript_webhook(request: TranscriptRequest):
 async def webhook(transcript: dict, uid: str):
     """Handle incoming conversation summaries from OMI."""
     logger.info(f"Received conversation from UID: {uid}")
-    
-
-
+    # 1. Check if the conversation requires action
     actionable = await is_actionable_for_agent(transcript)
     
     if actionable:
         logger.info("Conversation is actionable, proceeding to send to Telegram.")
         
-      
+        # 2. Format the summary for Telegram
         formatted_summary = format_summary(transcript)
         logger.info(f"Formatted summary:\n{formatted_summary}")
         
