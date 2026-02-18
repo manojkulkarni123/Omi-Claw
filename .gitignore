@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Telethon session files
+*.session
+*.session-journal
+
+# Logs
+*.log
+
+# Workspace
+.vscode/
+.idea/
+.DS_Store

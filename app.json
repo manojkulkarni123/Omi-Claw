@@ -1,0 +1,10 @@
+{
+  "id": "openclaw-strategist",
+  "name": "OpenClaw Strategist",
+  "description": "Intelligent gateway that turns OMI conversations into tasks for your OpenClaw agent (Gmail, Calendar, Research, and more).",
+  "author": "OpenClaw Team",
+  "category": "productivity",
+  "capabilities": ["webhook", "notifications"],
+  "webhook_url": "https://YOUR_DOMAIN/conversation",
+  "setup_instructions": "1. Deploy the OpenClaw OMI Bridge. 2. Configure your .env with Groq and Telegram credentials. 3. Input your server URL here."
+}
